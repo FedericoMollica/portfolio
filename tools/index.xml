@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools on Federico Mollica - TechBlog</title>
+    <link>http://localhost:1313/tools/</link>
+    <description>Recent content in Tools on Federico Mollica - TechBlog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Federico Mollica</copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tools/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>7z</title>
+      <link>http://localhost:1313/tools/7z/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/7z/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Binwalk</title>
+      <link>http://localhost:1313/tools/binwalk/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/binwalk/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Burp Suite</title>
+      <link>http://localhost:1313/tools/burp-suite/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/burp-suite/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>CUPP</title>
+      <link>http://localhost:1313/tools/cupp/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/cupp/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Curl</title>
+      <link>http://localhost:1313/tools/curl/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/curl/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>CyberChef</title>
+      <link>http://localhost:1313/tools/cyberchef/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/cyberchef/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Enum4linux</title>
+      <link>http://localhost:1313/tools/enum4linux/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/enum4linux/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Exiftool</title>
+      <link>http://localhost:1313/tools/exiftool/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/exiftool/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>FTP</title>
+      <link>http://localhost:1313/tools/ftp/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/ftp/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Gobuster</title>
+      <link>http://localhost:1313/tools/gobuster/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/gobuster/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Hashcat</title>
+      <link>http://localhost:1313/tools/hashcat/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/hashcat/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Hexedit</title>
+      <link>http://localhost:1313/tools/hexedit/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/hexedit/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Hydra</title>
+      <link>http://localhost:1313/tools/hydra/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/hydra/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>John the Ripper</title>
+      <link>http://localhost:1313/tools/john-the-ripper/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/john-the-ripper/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Mysql</title>
+      <link>http://localhost:1313/tools/mysql/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/mysql/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Netcat</title>
+      <link>http://localhost:1313/tools/netcat/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/netcat/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Nmap</title>
+      <link>http://localhost:1313/tools/nmap/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/nmap/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Pspy64</title>
+      <link>http://localhost:1313/tools/pspy64/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/pspy64/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>SCP</title>
+      <link>http://localhost:1313/tools/scp/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/scp/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Searchsploit</title>
+      <link>http://localhost:1313/tools/searchsploit/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/searchsploit/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>SSH</title>
+      <link>http://localhost:1313/tools/ssh/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/ssh/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Ssh2john</title>
+      <link>http://localhost:1313/tools/ssh2john/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/ssh2john/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Steghide</title>
+      <link>http://localhost:1313/tools/steghide/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/steghide/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Strings</title>
+      <link>http://localhost:1313/tools/strings/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/strings/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Unzip</title>
+      <link>http://localhost:1313/tools/unzip/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/unzip/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Wget</title>
+      <link>http://localhost:1313/tools/wget/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/wget/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Zip2john</title>
+      <link>http://localhost:1313/tools/zip2john/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/zip2john/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Pi-Installer</title>
+      <link>http://localhost:1313/tools/pi-installer/</link>
+      <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tools/pi-installer/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

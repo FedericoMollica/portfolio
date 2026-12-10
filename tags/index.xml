@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Federico Mollica - TechBlog</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on Federico Mollica - TechBlog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Federico Mollica</copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Brute Force</title>
+      <link>http://localhost:1313/tags/brute-force/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/brute-force/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Brute Force FTP</title>
+      <link>http://localhost:1313/tags/brute-force-ftp/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/brute-force-ftp/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Brute Force SSH</title>
+      <link>http://localhost:1313/tags/brute-force-ssh/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/brute-force-ssh/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Cryptography</title>
+      <link>http://localhost:1313/tags/cryptography/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/cryptography/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>CTF</title>
+      <link>http://localhost:1313/tags/ctf/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/ctf/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Decoding</title>
+      <link>http://localhost:1313/tags/decoding/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/decoding/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Enumeration</title>
+      <link>http://localhost:1313/tags/enumeration/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/enumeration/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>FTP</title>
+      <link>http://localhost:1313/tags/ftp/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/ftp/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Hash Cracking</title>
+      <link>http://localhost:1313/tags/hash-cracking/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/hash-cracking/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Image Analysis</title>
+      <link>http://localhost:1313/tags/image-analysis/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/image-analysis/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Lateral Movement</title>
+      <link>http://localhost:1313/tags/lateral-movement/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/lateral-movement/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Linux</title>
+      <link>http://localhost:1313/tags/linux/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/linux/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Password Cracking</title>
+      <link>http://localhost:1313/tags/password-cracking/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/password-cracking/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Privilege Escalation</title>
+      <link>http://localhost:1313/tags/privilege-escalation/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/privilege-escalation/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Process Analysis</title>
+      <link>http://localhost:1313/tags/process-analysis/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/process-analysis/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Reverse Shell</title>
+      <link>http://localhost:1313/tags/reverse-shell/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/reverse-shell/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>SMB</title>
+      <link>http://localhost:1313/tags/smb/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/smb/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>SQL</title>
+      <link>http://localhost:1313/tags/sql/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/sql/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Steganography</title>
+      <link>http://localhost:1313/tags/steganography/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/steganography/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Web</title>
+      <link>http://localhost:1313/tags/web/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/web/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Raspberry-Pi</title>
+      <link>http://localhost:1313/tags/raspberry-pi/</link>
+      <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/raspberry-pi/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Tutorial</title>
+      <link>http://localhost:1313/tags/tutorial/</link>
+      <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/tags/tutorial/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

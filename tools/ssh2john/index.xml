@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ssh2john on Federico Mollica - TechBlog</title>
+    <link>http://localhost:1313/tools/ssh2john/</link>
+    <description>Recent content in Ssh2john on Federico Mollica - TechBlog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Federico Mollica</copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tools/ssh2john/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Basic Pentesting - CTF</title>
+      <link>http://localhost:1313/posts/basic_pentesting_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/basic_pentesting_writeup/</guid>
+      <description>A web server exposed development notes via a hidden directory and anonymous SMB revealed local users. A weak SSH password gave initial access as the first user; a world-readable SSH key with a weak passphrase enabled lateral movement to the second user.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/basic_pentesting_writeup/featured.png" />
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog on Federico Mollica - TechBlog</title>
+    <link>http://localhost:1313/categories/blog/</link>
+    <description>Recent content in Blog on Federico Mollica - TechBlog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Federico Mollica</copyright>
+    <lastBuildDate>Tue, 22 Jul 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/blog/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Installing and Setting up Raspberry Pi 0S (Desktop)</title>
+      <link>http://localhost:1313/posts/installing_setting_pi_os/</link>
+      <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/installing_setting_pi_os/</guid>
+      <description>How to install and set up Raspberry Pi OS using Pi-Installer.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/installing_setting_pi_os/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Let&#39;s Build Our Raspberry Pi Server!</title>
+      <link>http://localhost:1313/posts/lets_build_our_pi_server/</link>
+      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/lets_build_our_pi_server/</guid>
+      <description>How to build the Raspberry Pi Server using the db-tronic  M.2 NVMe PCIe hat kit</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/lets_build_our_pi_server/featured.png" />
+    </item>
+    
+    <item>
+      <title>Raspberry Pi 5 - 16GB db-tronic PcIe M.2 NVMEe Kit</title>
+      <link>http://localhost:1313/posts/raspberry_pi_db_tronic_kit/</link>
+      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/raspberry_pi_db_tronic_kit/</guid>
+      <description>Raspberry Pi models and Raspberry Pi5 - 16GB db-tronic kit PcIe M.2 NVMEe kit</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/raspberry_pi_db_tronic_kit/featured.png" />
+    </item>
+    
+    <item>
+      <title>Welcome Raspberry Pi!</title>
+      <link>http://localhost:1313/posts/welcome_raspberry_pi/</link>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/welcome_raspberry_pi/</guid>
+      <description>Welcome Raspberry Pi!</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/welcome_raspberry_pi/featured.png" />
+    </item>
+    
+  </channel>
+</rss>

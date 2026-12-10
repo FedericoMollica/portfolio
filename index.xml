@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Federico Mollica - TechBlog</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Federico Mollica - TechBlog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Federico Mollica</copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 15:01:58 +0100</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Thu, 19 Nov 2026 15:01:58 +0100</pubDate>
+      
+      <guid>http://localhost:1313/about/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Agent Sudo - CTF</title>
+      <link>http://localhost:1313/posts/agent_sudo_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/agent_sudo_writeup/</guid>
+      <description>User-Agent identification, FTP brute force, a password hidden in images, SSH as the second agent, and a sudo version exploit to root.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/agent_sudo_writeup/featured.png" />
+    </item>
+    
+    <item>
+      <title>Basic Pentesting - CTF</title>
+      <link>http://localhost:1313/posts/basic_pentesting_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/basic_pentesting_writeup/</guid>
+      <description>A web server exposed development notes via a hidden directory and anonymous SMB revealed local users. A weak SSH password gave initial access as the first user; a world-readable SSH key with a weak passphrase enabled lateral movement to the second user.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/basic_pentesting_writeup/featured.png" />
+    </item>
+    
+    <item>
+      <title>Bounty Hacker - CTF</title>
+      <link>http://localhost:1313/posts/bounty_hacker_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/bounty_hacker_writeup/</guid>
+      <description>A ftp server with anonymous user login, weak password policy gave SSH initial access as the first user and /bin/tar permission command as root allowed privilege escalation.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/bounty_hacker_writeup/featured.jpeg" />
+    </item>
+    
+    <item>
+      <title>Break Out The Cage - CTF</title>
+      <link>http://localhost:1313/posts/break_out_the_cage_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/break_out_the_cage_writeup/</guid>
+      <description>Anonymous FTP, Base64 and Vigenere credentials, a writable quotes file abused for a reverse shell, and a root password hidden in an email.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/break_out_the_cage_writeup/featured.jpeg" />
+    </item>
+    
+    <item>
+      <title>Checkmate - CTF</title>
+      <link>http://localhost:1313/posts/checkmate_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/checkmate_writeup/</guid>
+      <description>Default and keyword passwords open two web logins. A profile wordlist opens the social site. A SHA256 filename and a predictable pattern then produce the SSH password.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/checkmate_writeup/featured.png" />
+    </item>
+    
+    <item>
+      <title>Dreaming - CTF</title>
+      <link>http://localhost:1313/posts/dreaming_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/dreaming_writeup/</guid>
+      <description>A default Pluck password leads to an authenticated upload and a web shell. A script and a database field then move access from lucien to death. A writable Python library run by a scheduled job reaches morpheus.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/dreaming_writeup/featured.png" />
+    </item>
+    
+    <item>
+      <title>Lian_Yu - CTF</title>
+      <link>http://localhost:1313/posts/lianyu_writeup/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/lianyu_writeup/</guid>
+      <description>Hidden web content leads to an FTP login. A repaired image and steganography reveal an SSH password. sudo pkexec is then used to read the root flag.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/lianyu_writeup/featured.jpeg" />
+    </item>
+    
+    <item>
+      <title>Disclaimer</title>
+      <link>http://localhost:1313/disclaimer/</link>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/disclaimer/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Installing and Setting up Raspberry Pi 0S (Desktop)</title>
+      <link>http://localhost:1313/posts/installing_setting_pi_os/</link>
+      <pubDate>Tue, 22 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/installing_setting_pi_os/</guid>
+      <description>How to install and set up Raspberry Pi OS using Pi-Installer.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/installing_setting_pi_os/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Let&#39;s Build Our Raspberry Pi Server!</title>
+      <link>http://localhost:1313/posts/lets_build_our_pi_server/</link>
+      <pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/lets_build_our_pi_server/</guid>
+      <description>How to build the Raspberry Pi Server using the db-tronic  M.2 NVMe PCIe hat kit</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/lets_build_our_pi_server/featured.png" />
+    </item>
+    
+    <item>
+      <title>Raspberry Pi 5 - 16GB db-tronic PcIe M.2 NVMEe Kit</title>
+      <link>http://localhost:1313/posts/raspberry_pi_db_tronic_kit/</link>
+      <pubDate>Tue, 08 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/raspberry_pi_db_tronic_kit/</guid>
+      <description>Raspberry Pi models and Raspberry Pi5 - 16GB db-tronic kit PcIe M.2 NVMEe kit</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/raspberry_pi_db_tronic_kit/featured.png" />
+    </item>
+    
+    <item>
+      <title>Welcome Raspberry Pi!</title>
+      <link>http://localhost:1313/posts/welcome_raspberry_pi/</link>
+      <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/posts/welcome_raspberry_pi/</guid>
+      <description>Welcome Raspberry Pi!</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/welcome_raspberry_pi/featured.png" />
+    </item>
+    
+  </channel>
+</rss>
